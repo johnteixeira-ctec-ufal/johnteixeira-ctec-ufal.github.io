@@ -15,7 +15,7 @@ about:
       href: https://github.com/johnteixeira-ctec-ufal
 ---
 
-and coupled multiphysics phenomena, specializing in AI-assisted numerical modeling and simulation (SciML). I am currently an Assistant Professor at the [Federal University of Alagoas](https://ufal.br/), teaching courses in the [Petroleum Engineering undergraduate program](https://ctec.ufal.br/graduacao/engenharia-do-petroleo).
+I am a chemical engineer with experience in nonlinear dynamical systems, thermodynamics, and coupled multiphysics phenomena, specializing in AI-assisted numerical modeling and simulation (SciML). I am currently an Assistant Professor at the [Federal University of Alagoas](https://ufal.br/), teaching courses in the [Petroleum Engineering undergraduate program](https://ctec.ufal.br/graduacao/engenharia-do-petroleo).
 
 My expertise spans a cross-disciplinary approach that integrates chemical process engineering with petroleum engineering to develop sustainable energy solutions. Primarily focused on critical challenges in energy transition and decarbonization, with emphasis on thermodynamics/phase equilibrium coupled to the transport of momentum, heat, and mass.
 
