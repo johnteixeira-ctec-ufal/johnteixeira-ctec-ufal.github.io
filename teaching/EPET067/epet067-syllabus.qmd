@@ -1,0 +1,28 @@
+---
+title: "O&G Production Facilities"
+subtitle: "EPET067 — Undergraduate Course · Petroleum Engineering (CTEC/UFAL)"
+lang: en
+---
+
+[← Back to Teaching](/content/teaching.qmd)
+
+::: {.callout-note}
+## Course Syllabus (In Preparation)
+Detailed lecture notes, process simulation exercises, and schedule will be updated here for the upcoming academic term.
+:::
+
+## Course Overview
+
+Fundamentals of surface oil and gas processing facilities, multiphase gathering systems, primary separation, fluid treatment, compression/pumping, and flow assurance in production operations.
+
+## Core Topics
+
+1. **Production System Architecture** — Onshore and offshore surface facilities, manifolds, and gathering networks.
+2. **Phase Behavior & Multiphase Flow** — Thermodynamics of hydrocarbon mixtures, pressure drop, and flow regimes in pipelines.
+3. **Primary Separation** — Two-phase and three-phase separators: sizing, internals, and operational control.
+4. **Oil, Gas & Produced Water Treatment** — Dehydration, desalting, gas sweetening/dehydration, and water specification.
+5. **Flow Assurance & Fluid Transport** — Hydrates, waxes, mineral scaling, corrosion, pumping, and gas compression.
+
+## Contact
+
+For syllabus details or course materials, please contact [**jonathan.teixeira@ufal.br**](mailto:jonathan.teixeira@ufal.br).

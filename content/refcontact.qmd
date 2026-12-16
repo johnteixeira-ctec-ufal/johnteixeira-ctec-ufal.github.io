@@ -1,0 +1,24 @@
+---
+title: "📧 Contact"
+lang: en
+---
+
+I'm always open to collaboration, research discussions, and professional opportunities.
+
+## Email
+
+📧 [**jonathan.teixeira@ufal.br**](mailto:jonathan.teixeira@ufal.br)
+
+## Office
+
+🏛️ Federal University of Alagoas (UFAL)  
+Technology Center (CTEC)  
+Av. Lourival Melo Mota, s/n — Tabuleiro do Martins  
+Maceió‑AL, 57072‑900, Brazil
+
+## Social
+
+- [CV Lattes](http://lattes.cnpq.br/2372591257623213)
+- [GitHub](https://github.com/johnteixeira-ctec-ufal)
+- [LinkedIn](https://www.linkedin.com/in/jonathanteixeira/?locale=en)
+- [Google Scholar](https://scholar.google.com/citations?user=8KuMyNUAAAAJ&hl=en)

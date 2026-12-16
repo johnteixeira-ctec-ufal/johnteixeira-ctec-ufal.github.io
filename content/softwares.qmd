@@ -1,0 +1,35 @@
+---
+title: "Softwares & GitHub"
+author: "Jonathan C. Teixeira"
+date: last-modified
+lang: en
+---
+
+Here you will find open‑source tools and code developed or maintained by me.
+
+## Featured Repositories
+
+::: {.card}
+### [GeoPy](https://github.com/johnteixeira-ctec-ufal/geopy)
+**Python library** for geomechanical analysis — stress tensor operations, failure criteria, and wellbore stability.
+:::
+
+::: {.card}
+### [ResSim](https://github.com/johnteixeira-ctec-ufal/ressim)
+**Reservoir simulation framework** — black‑oil and compositional models with finite‑volume discretisation.
+:::
+
+::: {.card}
+### [FracFlow](https://github.com/johnteixeira-ctec-ufal/fracflow)
+**Fracture flow simulator** — discrete fracture network (DFN) modelling with coupled flow and deformation.
+:::
+
+---
+
+## Briefings & Documentation
+
+- [GeoPy — API Reference](/softwares/geopy-api.html)
+- [ResSim — User Guide](/softwares/ressim-guide.pdf)
+- [FracFlow — Theory Manual](/softwares/fracflow-theory.pdf)
+
+All code is available under open‑source licenses. Contributions and feedback are welcome!

@@ -1,0 +1,18 @@
+---
+title: "Blog"
+author: "Jonathan C. Teixeira"
+date: last-modified
+lang: en
+listing:
+  type: default
+  contents: "blog-posts/*.qmd"
+  sort: "date desc"
+  categories: true
+---
+
+Welcome to my blog. Here I share thoughts on geomechanics, scientific computing, and academic life.
+
+::: {.callout-note}
+## Latest posts
+{{< list-posts >}}
+:::

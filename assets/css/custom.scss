@@ -1,0 +1,245 @@
+/*-- scss:defaults --*/
+$transition-speed: 0.3s !default;
+$main-color: #001158;
+$accent-color: #8592BC;
+$light-accent-color: #E7E9f2;
+$title-slide-text-color: #fff;
+$background-color: #fff;
+$footer-text-color: #fff;
+
+/*-- scss:rules --*/
+/* ----------------------------------------------
+   TIPOGRAFIA E CORES
+   ---------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+    --font-sans: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+    --transition-speed: #{$transition-speed};
+}
+
+body {
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    transition: background-color var(--transition-speed) ease,
+        color var(--transition-speed) ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* ----------------------------------------------
+   NAVBAR FIXA COM SOMBRA SUAVE
+   ---------------------------------------------- */
+.navbar {
+    box-shadow: 0 2px 12px rgba(0, 17, 88, 0.25);
+    transition: box-shadow var(--transition-speed) ease,
+        background-color var(--transition-speed) ease;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+body.quarto-light #quarto-header.fixed-top .navbar,
+body.quarto-light .navbar.fixed-top {
+    background-color: hsla(0, 0%, 100%, 0.85) !important;
+}
+
+body.quarto-dark #quarto-header.fixed-top .navbar,
+body.quarto-dark .navbar.fixed-top {
+    background-color: rgba(18, 18, 30, 0.92) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: -0.03em;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.9rem !important;
+    border-radius: 6px;
+    transition: background-color var(--transition-speed) ease,
+        color var(--transition-speed) ease;
+}
+
+body.quarto-light .nav-link:hover,
+body.quarto-light .nav-link:focus {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+body.quarto-dark .nav-link:hover,
+body.quarto-dark .nav-link:focus {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > ul > li > a:hover {
+    border-left: 2px solid #3399f3;
+    color: #3399f3 !important;
+}
+
+/* ----------------------------------------------
+   CONTEÚDO PRINCIPAL — ESPAÇAMENTO E TRANSIÇÕES
+   ---------------------------------------------- */
+main {
+    padding-top: 4.5rem;
+    transition: opacity var(--transition-speed) ease;
+}
+
+.quarto-title-block .quarto-title .title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+}
+
+.lead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #4a4a5a;
+}
+
+body.quarto-dark .lead {
+    color: #b0b0c0;
+}
+
+/* ----------------------------------------------
+   LINKS COM TRANSIÇÃO SUAVE
+   ---------------------------------------------- */
+a {
+    transition: color var(--transition-speed) ease,
+        background-color var(--transition-speed) ease,
+        border-color var(--transition-speed) ease;
+}
+
+a:not(.btn):not(.nav-link):not(.navbar-brand):not(.about-link):not(.quarto-navigation-tool) {
+    color: #3377c6;
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+}
+
+a:not(.btn):not(.nav-link):not(.navbar-brand):not(.about-link):not(.quarto-navigation-tool):hover {
+    border-bottom-color: currentColor;
+}
+
+body.quarto-dark a:not(.btn):not(.nav-link):not(.navbar-brand):not(.about-link):not(.quarto-navigation-tool) {
+    color: #66aaff;
+}
+
+/* ----------------------------------------------
+   BOTÃO DE ALTERNÂNCIA DARK/LIGHT
+   (personalização do toggle nativo do Quarto)
+   ---------------------------------------------- */
+.quarto-color-scheme-toggle {
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color var(--transition-speed) ease,
+        transform 0.5s ease;
+}
+
+.quarto-color-scheme-toggle:hover {
+    transform: scale(1.08);
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+body.quarto-dark .quarto-color-scheme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* ----------------------------------------------
+   CARDS E BLOCOS (para Research / Projects)
+   ---------------------------------------------- */
+.card {
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    margin-bottom: 1.5rem;
+    transition: transform 0.25s ease, box-shadow 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+section.card {
+    padding: 1.5rem 1.5rem 1.8rem;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+body.quarto-dark .card {
+    background-color: rgba(30, 30, 50, 0.7);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.quarto-dark .card:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+section.card > h1:first-child,
+section.card > h2:first-child,
+section.card > h3:first-child,
+.card-body h1,
+.card-body h2,
+.card-body h3 {
+    margin-top: 0;
+}
+
+section.card img {
+    display: block;
+    margin: 0.75rem auto 0;
+    border-radius: 10px;
+}
+
+/* ----------------------------------------------
+   PROJECT CARDS WITH EXPLICIT BOOTSTRAP CLASSES
+   ---------------------------------------------- */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    background-color: #f0f2f5;
+}
+
+body.quarto-dark .card-img-top {
+    background-color: #2a2a40;
+}
+
+.card-body {
+    padding: 1.5rem 1.5rem 1.8rem;
+}
+
+/* ----------------------------------------------
+   RESPONSIVIDADE
+   ---------------------------------------------- */
+@media (max-width: 768px) {
+    .quarto-title-block .quarto-title .title {
+        font-size: 2rem;
+    }
+
+    .lead {
+        font-size: 1.1rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+}

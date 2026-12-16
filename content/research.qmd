@@ -1,0 +1,87 @@
+---
+title: "🔬 Research & Projects"
+lang: en
+---
+
+My research focuses on **predictive mathematical and computational modelling** of multiphysics phenomena, integrating geomechanics, fluid flow, thermodynamics, and geochemistry across diverse energy transition, decarbonization, and environmental applications.
+
+---
+
+## Macro Research Areas
+
+### 🫧 Complex Flows, Coupled Multiphysics & Scientific Computing
+- Multiphase flow in **fractured and karstified** reservoirs with(out) hydro‑mechanical coupling.
+- Assessment of **geochemical and geomechanical integrity** of caprocks and reservoirs under acid stimulation and mineral scaling.
+- Modeling of **salt cavern leaching and creep** for underground storage of hydrogen, CO₂, and natural gas.
+- CFD and reactive transport modeling for pipelines, separators, and industrial equipment.
+
+### 🏭 Dynamical Modeling, Process Intensification & Phase Behavior
+- **Dynamic systems analysis**, bifurcation, chaos, and surrogate‑based optimization for renewable fuels, reactive distillation, and O&G production systems.
+- **Phase behavior** of CO₂, H₂, natural gas, and brine mixtures under high‑pressure / high‑temperature conditions.
+- 4E analysis framework (**Energy, Exergy, Economic, and Environmental evaluation**) and process intensification and simulation for **biofuels**, green diesel, and **CCUS** (Carbon Capture, Utilization, and Storage).
+- **Fault detection and diagnostics**, and **parameter estimation** in engineering systems.
+
+
+---
+
+## Selected Projects
+
+::: {.card}
+### 🧱 Oxidative Covers for Landfills
+Evaluating the performance of alternative cover layers (organic compost) using digitalized solid waste landfills to reduce fugitive biogas emissions, considering wetting‑drying cycles and mass transport.
+
+![](img/projects/digital-landfill-cover.png)
+:::
+
+::: {.card}
+### ⚗️ Scale Inhibitor Injection Modeling
+Numerical simulation of multiphase flow and inhibitor transport in oil production pipelines to define optimal chemical injection strategies for scale prevention.
+
+![](img/projects/scale-inhibitor.png)
+:::
+
+::: {.card}
+### 💧 Tikuna Aquifer – Flow & Salinity
+Numerical modeling of variable‑density flow and salinity distribution in the Tikuna aquifer system, integrating wellbore and reservoir data to build a regional hydrogeological model.
+
+![](img/projects/tikuna_workflow_final.png)
+:::
+
+::: {.card}
+### 🏭 Process Optimization and System Identification Based on Hybrid Models
+By combining data-driven or surrogate models with first-principles models within the context of Digital Twins, we aim to predict unwanted transitions between steady states, failures, and process-inherent oscillations—as well as avoid controllability issues—thereby identifying latent components or variables missing from the model.
+
+![](img/projects/OptimSI.png){width=100%}
+:::
+
+::: {.card}
+### 🛢️ Wellbore, Cap-Rock, and Fault Sealing Stability
+Coupled thermo‑poro‑elastic modelling, focusing on wellbore stability in drilling operations, cap-rock, and fault sealing and reactivation analysis.
+
+![](img/projects/oneWay.png){width=100%}
+:::
+
+::: {.card}
+### 🗺 Multi-criteria analysis for Underground Storage
+Multi-criteria analysis for screening and selection aimed at identifying potential geological carbon storage (CCS) sites during early prospecting phases.
+
+![](img/projects/MC-CCS.png)
+:::
+
+
+::: {.card}
+### 🪨 Underground Storage in Salt Caverns and Depleted Reservoirs
+Numerical simulation of fluid‑brine‑rock interactions, phase behavior and cyclic storage performance.
+
+![](img/projects/cavern.png)
+:::
+
+---
+
+## Keywords & Applications
+
+**Transport phenomena** ·  **Scientific computing** ·  **Agentic AI systems** · **Reactive transport modeling** · **System Identification** · **Wellbore stability** · **Fault Detection** · **Hydraulic fracturing** · **Predictive Models** · **Salt caverns** · **CCS / CCUS** · **Hydrogen storage** · **Phase equilibria** · **Biomass & biofuels**
+
+---
+
+*For a complete list of publications and software, please visit my [CV Lattes](http://lattes.cnpq.br/2372591257623213) or [Google Scholar](https://scholar.google.com/citations?user=8KuMyNUAAAAJ&hl=en).*

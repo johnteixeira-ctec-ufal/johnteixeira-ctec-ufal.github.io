@@ -1,0 +1,28 @@
+---
+title: "Reservoir Engineering II"
+subtitle: "EPET060 — Undergraduate Course · Petroleum Engineering (CTEC/UFAL)"
+lang: en
+---
+
+[← Back to Teaching](/content/teaching.qmd)
+
+::: {.callout-note}
+## Course Syllabus (In Preparation)
+Detailed lecture notes, computational assignments, and schedule will be updated here for the upcoming academic term.
+:::
+
+## Course Overview
+
+Study of multiphase fluid flow in porous media, displacement mechanisms, immiscible recovery processes, well testing fundamentals, and introduction to numerical reservoir simulation.
+
+## Core Topics
+
+1. **Multiphase Flow in Porous Media** — Relative permeability, capillary pressure, and fractional flow theory.
+2. **Immiscible Displacement** — Buckley–Leverett theory, frontal advance, and waterflooding performance.
+3. **Natural Water Influx** — Steady, pseudo-steady, and unsteady-state aquifer models (Schilthuis, Fetkovich, Van Everdingen–Hurst).
+4. **Pressure Transient Analysis** — Diffusivity equation, drawdown and buildup tests.
+5. **Introduction to Reservoir Simulation** — Finite-difference/finite-volume discretization and computational exercises.
+
+## Contact
+
+For syllabus details or course materials, please contact [**jonathan.teixeira@ufal.br**](mailto:jonathan.teixeira@ufal.br).

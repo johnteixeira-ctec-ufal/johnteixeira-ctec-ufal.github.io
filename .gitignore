@@ -1,0 +1,16 @@
+# Quarto build & cache
+/_site/
+/.quarto/
+_quarto_internal_scss_error.scss
+*_files/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python / Julia / Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+
+**/*.quarto_ipynb

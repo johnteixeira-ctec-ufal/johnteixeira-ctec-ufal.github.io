@@ -1,0 +1,28 @@
+---
+title: "Mathematical Methods for Engineering"
+subtitle: "Graduate Course · Civil Engineering Graduate Program (PPGEC/UFAL)"
+lang: en
+---
+
+[← Back to Teaching](/content/teaching.qmd)
+
+::: {.callout-note}
+## Course Syllabus (In Preparation)
+Detailed lecture notes, problem sets, and schedule will be updated here for the upcoming academic term.
+:::
+
+## Course Overview
+
+Analytical and semi-analytical mathematical methods for formulating and solving linear and nonlinear differential equations arising in continuum mechanics, transport phenomena, and engineering analysis.
+
+## Core Topics
+
+1. **Linear Operators & Vector Spaces** — Eigenvalue problems, Sturm–Liouville theory, and orthogonal expansions.
+2. **Ordinary Differential Equations & Dynamical Systems** — Linear/nonlinear systems, stability, phase-plane, and bifurcation concepts.
+3. **Partial Differential Equations in Engineering** — Classification, boundary-value problems, separation of variables, and Green's functions.
+4. **Integral Transforms & Variational Principles** — Fourier/Laplace transforms, weak formulations, and calculus of variations.
+5. **Perturbation & Asymptotic Methods** — Scaling, non-dimensionalization, and regular/singular perturbation techniques.
+
+## Contact
+
+For syllabus details or course materials, please contact [**jonathan.teixeira@ufal.br**](mailto:jonathan.teixeira@ufal.br).

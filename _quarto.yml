@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "!course-template/**"
+
+website:
+  title: "Jonathan Teixeira"
+  site-url: https://johnteixeira-ctec-ufal.github.io
+  description: "Academic personal website — Geomechanics, Reservoir Engineering, Scientific Computing"
+  cookie-consent:
+    type: express
+    style: headline
+    palette: dark
+  reader-mode: true
+  sidebar: false
+  # Navegação fixa no topo
+  navbar:
+    fixed: top
+    background: light
+    search: true
+    right:
+      - text: "Home"
+        href: /content/index.html
+      - text: "Research"
+        href: /content/research.html
+      - text: "Teaching"
+        href: /content/teaching.html
+      # - text: "Blog"
+      #   href: /content/blog.html
+      # - text: "Softwares"
+      #   href: /content/softwares.html
+      - text: "Contact"
+        href: /content/refcontact.html
+      # - icon: github
+      #   href: https://github.com/johnteixeira-ctec-ufal
+      #   aria-label: GitHub
+      # - icon: linkedin
+      #   href: https://www.linkedin.com/in/jonathanteixeira/?locale=en
+      #   aria-label: LinkedIn
+
+  # Rodapé
+  page-footer:
+    left: "© 2026 Jonathan C. Teixeira"
+    right:
+      - icon: file-person-fill
+        href: http://lattes.cnpq.br/2372591257623213
+      - icon: github
+        href: https://github.com/johnteixeira-ctec-ufal
+      - icon: linkedin
+        href: https://www.linkedin.com/in/jonathanteixeira/?locale=en
+
+format:
+  html:
+    theme:
+      light: [spacelab, assets/css/custom.scss]
+      dark: [darkly, assets/css/custom.scss]
+    highlight-style: github
+    toc: true
+    respect-user-color-scheme: true
+    code-fold: true
+    smooth-scroll: true

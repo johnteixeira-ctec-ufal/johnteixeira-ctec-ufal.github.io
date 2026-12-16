@@ -1,0 +1,44 @@
+---
+title: "Jonathan da Cunha Teixeira"
+about:
+  template: solana
+  image: img/profile.png
+  links:
+    - icon: file-person-fill
+      text: CV Lattes
+      href: http://lattes.cnpq.br/2372591257623213
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jonathanteixeira/?locale=en
+    - icon: github
+      text: Github
+      href: https://github.com/johnteixeira-ctec-ufal
+---
+
+and coupled multiphysics phenomena, specializing in AI-assisted numerical modeling and simulation (SciML). I am currently an Assistant Professor at the [Federal University of Alagoas](https://ufal.br/), teaching courses in the [Petroleum Engineering undergraduate program](https://ctec.ufal.br/graduacao/engenharia-do-petroleo).
+
+My expertise spans a cross-disciplinary approach that integrates chemical process engineering with petroleum engineering to develop sustainable energy solutions. Primarily focused on critical challenges in energy transition and decarbonization, with emphasis on thermodynamics/phase equilibrium coupled to the transport of momentum, heat, and mass.
+
+This webpage was developed to show my career portfolio, gather useful technical information, and provide links to third-party stuff, such as profiles of coworkers and interesting people.
+
+I hope you like to be here! Don't hesitate to contact me if you realize I can help you with something 😊.
+
+Nice stay and best regards!
+
+
+---
+
+# Key research interests
+
+- **Predictive modeling**: AI-supported modeling and simulation applied to multiphysics phenomena related to flow and separation processes.
+
+- **Advanced biofuels**: non-linear dynamical process and process intensification applied to biofuels production (e.g. Green diesel, BioJet, Methanol-to-Jet).
+
+- **Multiphysics modeling**: study and development of reactive multiphase flow modeling (e.g., mineralization, fluid-fluid and rock-fluid interactions) observed in flow assurance and reservoir-well integrity within the context of carbon (CO₂) capture, transport, and underground storage, as well as energy carriers (H₂) and natural gas. 
+
+
+---
+
+# Teaching
+
+I have the opportunity to deliver lectures covering **Reservoir Engineering**, **O&G production facilities**, **Computational Geomechanics**, and **Numerical and Scientific Computing applied to transport phenomena**.
