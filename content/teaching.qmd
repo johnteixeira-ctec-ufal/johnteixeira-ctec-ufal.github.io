@@ -9,7 +9,7 @@ Below are course descriptions and links to course webpages for classes I have ta
 
 | Course | Level | Institution |
 |--------|-------|-------------|
-| Reservoir Engineering II | Undergraduate | UFAL |
+| [Reservoir Engineering II (EPET-060)](https://johnteixeira-ctec-ufal.github.io/EPET060-ER2-lectures/) | Undergraduate | UFAL |
 | O&G Production Facilities | Undergraduate | UFAL |
 | Analysis & Modeling of Sedimentary Basins | Undergraduate | UFAL |
 | Scientific Computing | Graduate | PPGEC-UFPE |
@@ -28,7 +28,7 @@ I believe in active, problem‑based learning. My classes combine theoretical fo
 
 Undergraduate courses:
 
-- [Reservoir Engineering II](/teaching/EPET060/epet060-syllabus.qmd)
+- [Reservoir Engineering II (EPET-060)](https://johnteixeira-ctec-ufal.github.io/EPET060-ER2-lectures/)
 
 - [O&G Production Facilities](/teaching/EPET067/epet067-syllabus.qmd)
 

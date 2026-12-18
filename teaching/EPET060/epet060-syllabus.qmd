@@ -7,8 +7,9 @@ lang: en
 [← Back to Teaching](/content/teaching.qmd)
 
 ::: {.callout-note}
-## Course Syllabus (In Preparation)
-Detailed lecture notes, computational assignments, and schedule will be updated here for the upcoming academic term.
+## Course Website & Materials
+The full course website (syllabus, RevealJS slides, expanded Quarto manuscripts, and assignments) is available at:
+**[EPET-060 — Engenharia de Reservatórios II](https://johnteixeira-ctec-ufal.github.io/EPET060-ER2-lectures/)**
 :::
 
 ## Course Overview
