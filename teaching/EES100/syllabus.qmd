@@ -7,8 +7,9 @@ lang: en
 [← Back to Teaching](/content/teaching.qmd)
 
 ::: {.callout-note}
-## Course Syllabus (In Preparation)
-Detailed lecture notes, problem sets, and schedule will be updated here for the upcoming academic term.
+## Course Website & Materials
+Lecture notes and course materials are hosted at:
+**[EES-100 — Métodos Matemáticos para Engenharia](https://johnteixeira-ctec-ufal.github.io/EES100-MME-lectures/)** ([GitHub Repository](https://github.com/johnteixeira-ctec-ufal/EES100-MME-lectures))
 :::
 
 ## Course Overview

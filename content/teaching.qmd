@@ -10,11 +10,9 @@ Below are course descriptions and links to course webpages for classes I have ta
 | Course | Level | Institution |
 |--------|-------|-------------|
 | [Reservoir Engineering II (EPET-060)](https://johnteixeira-ctec-ufal.github.io/EPET060-ER2-lectures/) | Undergraduate | UFAL |
-| O&G Production Facilities | Undergraduate | UFAL |
-| Analysis & Modeling of Sedimentary Basins | Undergraduate | UFAL |
-| Scientific Computing | Graduate | PPGEC-UFPE |
-| Mathematical Methods for Engineering | Graduate | PPGEC-UFAL |
-| Chemical Process Modeling & Simulation | Graduate | PPGEQ - UFAL |
+| [O&G Production Facilities (EPET-067)](https://johnteixeira-ctec-ufal.github.io/EPET067-ProdSyst-Lectures/) | Undergraduate | UFAL |
+| [Mathematical Methods for Engineering (EES-100)](https://johnteixeira-ctec-ufal.github.io/EES100-MME-lectures/) | Graduate | PPGEC-UFAL |
+| [Modeling & Simulation of Chemical Processes (MEQ-212)](https://johnteixeira-ctec-ufal.github.io/MEQ212-ModSimChemProcesses/) | Graduate | PPGEQ - UFAL |
 
 ---
 
@@ -30,14 +28,10 @@ Undergraduate courses:
 
 - [Reservoir Engineering II (EPET-060)](https://johnteixeira-ctec-ufal.github.io/EPET060-ER2-lectures/)
 
-- [O&G Production Facilities](/teaching/EPET067/epet067-syllabus.qmd)
-
-- [Analysis & Modeling of Sedimentary Basins](/teaching/EPET064/epet064-syllabus.qmd)
+- [O&G Production Facilities (EPET-067)](https://johnteixeira-ctec-ufal.github.io/EPET067-ProdSyst-Lectures/)
 
 Graduate courses:
 
-- [Scientific Computing](/teaching/EES100/EES100.qmd)
+- [Mathematical Methods for Engineering (EES-100)](https://johnteixeira-ctec-ufal.github.io/EES100-MME-lectures/)
 
-- [Mathematical Methods for Engineering](/teaching/EES100/syllabus.qmd)
-
-- [Chemical Process Modeling & Simulation](/teaching/MEQ212/syllabus.qmd)
+- [Modeling & Simulation of Chemical Processes (MEQ-212)](https://johnteixeira-ctec-ufal.github.io/MEQ212-ModSimChemProcesses/)
